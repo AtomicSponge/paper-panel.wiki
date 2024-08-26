@@ -29,3 +29,18 @@ May also need to set exec on other folders:
 sudo chmod +x /home/minecraft
 sudo chmod +x /home/minecraft/paper
 ```
+Allow paperpanel account to control service:
+
+```
+sudo touch /usr/share/polkit-1/rules.d/systemd-minecraft.rules
+sudo nano /usr/share/polkit-1/rules.d/systemd-minecraft.rules
+```
+
+```
+polkit.addRule(function(action, subject) {
+    if (action.id == "org.freedesktop.systemd1.manage-units" &&
+        subject.user == "paperpanel") {
+        return polkit.Result.YES;
+    } 
+});
+```

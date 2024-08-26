@@ -38,9 +38,10 @@ sudo nano /usr/share/polkit-1/rules.d/systemd-minecraft.rules
 
 ```
 polkit.addRule(function(action, subject) {
-    if (action.id == "org.freedesktop.systemd1.manage-units" &&
-        subject.user == "paperpanel") {
-        return polkit.Result.YES;
-    } 
+  if (action.id == "org.freedesktop.systemd1.manage-units" &&
+    action.lookup("unit") == "minecraft.service" &&
+    subject.user == "paperpanel") {
+    return polkit.Result.YES;
+  } 
 });
 ```

@@ -2,8 +2,7 @@
 
 ### **Assumes Paper is already installed and running as a service.  See [running Paper with systemd](https://github.com/AtomicSponge/paper-systemd) for configuration steps.**
 
-user: 'minecraft' - runs server
-user: 'paperpanel' - runs panel software
+Create a service account:
 
 ```
 sudo useradd -m -r paperpanel

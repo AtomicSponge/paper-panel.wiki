@@ -1,1 +1,1 @@
-[Index](https://github.com/AtomicSponge/paper-panel/wiki/Index)
+[Index](https://github.com/AtomicSponge/paper-panel/wiki)

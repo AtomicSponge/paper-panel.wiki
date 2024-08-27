@@ -24,7 +24,7 @@ sudo chgrp -R mcserv /home/minecraft/paper
 sudo chmod -R g+rwx /home/minecraft/paper
 ```
 
-May also need to set exec on other folders:
+Set exec on folders:
 ```
 sudo chmod +x /home/minecraft
 sudo chmod +x /home/minecraft/paper

@@ -1,13 +1,13 @@
 ### **Assumes Paper is already installed and running as a service.  See [running Paper with systemd](https://github.com/AtomicSponge/paper-systemd) for configuration steps.**
 <sub>**If your configuration is different you will need to adjust the steps below accordingly.**</sub>
 
-Create a service account called `paperpanel`:
+First create a new user for the service account called `paperpanel`:
 ```
 sudo useradd -m -r paperpanel
 sudo passwd paperpanel
 ```
 
-Create group `mcserv`, add both users `minecraft` and `paperpanel`:
+Create a group `mcserv`, add both users `minecraft` and `paperpanel` to the group:
 ```
 sudo groupadd mcserv
 sudo usermod -a -G mcserv minecraft
@@ -26,7 +26,7 @@ sudo chmod +x /home/minecraft
 sudo chmod +x /home/minecraft/paper
 ```
 
-Allow `paperpanel` account to control service by creating a polkit rule:
+Allow `paperpanel` account to control the systemd service by creating a polkit rule:
 ```
 sudo touch /usr/share/polkit-1/rules.d/systemd-minecraft.rules
 ```

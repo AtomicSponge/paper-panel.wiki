@@ -1,5 +1,3 @@
-# wip
-
 ### **Assumes Paper is already installed and running as a service.  See [running Paper with systemd](https://github.com/AtomicSponge/paper-systemd) for configuration steps.**
 
 Create a service account called `paperpanel`:

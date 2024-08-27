@@ -36,7 +36,7 @@ Open the file for editing:
 sudo nano /usr/share/polkit-1/rules.d/systemd-minecraft.rules
 ```
 
-Enter the following and save the file:
+Enter the following and then save the file:
 ```
 polkit.addRule(function(action, subject) {
   if (action.id == "org.freedesktop.systemd1.manage-units" &&

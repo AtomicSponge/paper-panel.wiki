@@ -20,7 +20,7 @@ sudo chgrp -R mcserv /home/minecraft/paper
 sudo chmod -R g+rwx /home/minecraft/paper
 ```
 
-Set exec on permissions on the `/home/minecraft/paper` and it's home folder:
+Set exec on permissions on `/home/minecraft/paper` and its home folder:
 ```
 sudo chmod +x /home/minecraft
 sudo chmod +x /home/minecraft/paper
